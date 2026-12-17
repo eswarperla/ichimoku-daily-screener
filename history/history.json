@@ -1678,12 +1678,12 @@
   },
   {
     "asOfDate": "2026-12-15",
-    "generatedAt": "2026-12-15T15:52:49.257391+00:00",
-    "passing": 4,
+    "generatedAt": "2026-12-17T01:59:37.009595+00:00",
+    "passing": 3,
     "fetched": 499,
     "coverage": 0.9578,
     "byType": {
-      "BREAKOUT": 3,
+      "BREAKOUT": 2,
       "RESUMPTION": 0,
       "MIXED": 1,
       "MATURE": 0

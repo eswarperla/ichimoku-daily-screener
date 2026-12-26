@@ -1753,5 +1753,18 @@
       "MIXED": 3,
       "MATURE": 1
     }
+  },
+  {
+    "asOfDate": "2026-12-24",
+    "generatedAt": "2026-12-26T01:57:17.116104+00:00",
+    "passing": 27,
+    "fetched": 498,
+    "coverage": 0.9559,
+    "byType": {
+      "BREAKOUT": 22,
+      "RESUMPTION": 0,
+      "MIXED": 4,
+      "MATURE": 1
+    }
   }
 ]
